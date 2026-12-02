@@ -93,20 +93,45 @@ div[data-baseweb="select"] > div:focus-within {
     box-shadow: 0 0 0 1px #159A9C;
 }
 
-/* Button */
-.stFormSubmitButton button {
-    background-color: #205781 !important;
+/* ================= BUTTON ================= */
+
+.stFormSubmitButton button,
+.stFormSubmitButton button p,
+div[data-testid="stFormSubmitButton"] button,
+div[data-testid="stFormSubmitButton"] button p {
+    background-color: #159A9C !important;
     color: #FFFFFF !important;
     border: none !important;
-    border-radius: 7px !important;
-    height: 3rem;
-    font-weight: 600;
-    transition: 0.2s ease;
+    border-radius: 9px !important;
+    height: 3.2rem;
+    font-size: 1rem !important;
+    font-weight: 650 !important;
+    letter-spacing: 0.2px;
+    transition: all 0.2s ease;
 }
 
-.stFormSubmitButton button:hover {
-    background-color: #159A9C !important;
+/* Hover */
+.stFormSubmitButton button:hover,
+.stFormSubmitButton button:hover p,
+div[data-testid="stFormSubmitButton"] button:hover,
+div[data-testid="stFormSubmitButton"] button:hover p {
+    background-color: #117F83 !important;
+    color: #FFFFFF !important;
     border: none !important;
+}
+
+/* Focus */
+.stFormSubmitButton button:focus,
+div[data-testid="stFormSubmitButton"] button:focus {
+    color: #FFFFFF !important;
+    box-shadow: 0 0 0 3px #B8E4E2 !important;
+}
+
+/* Active */
+.stFormSubmitButton button:active,
+.stFormSubmitButton button:active p {
+    background-color: #0D6D72 !important;
+    color: #FFFFFF !important;
 }
 
 /* Result */
