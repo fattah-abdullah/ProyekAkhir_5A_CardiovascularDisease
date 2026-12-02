@@ -17,15 +17,17 @@ st.set_page_config(
 
 # ============================================================
 # CUSTOM CSS
+# COLOR PALETTE: MEDICAL BLUE + FRESH TEAL
 # ============================================================
 
 st.markdown("""
 <style>
 
-/* General */
+/* ================= GENERAL ================= */
+
 .stApp {
-    background-color: #F7F8F5;
-    color: #29332D;
+    background-color: #F4F8FB;
+    color: #263746;
 }
 
 .block-container {
@@ -34,139 +36,187 @@ st.markdown("""
     padding-bottom: 3rem;
 }
 
-/* Typography */
+/* ================= TYPOGRAPHY ================= */
+
 h1, h2, h3 {
-    color: #244C3A !important;
+    color: #174A70 !important;
     font-weight: 650 !important;
 }
 
-p, label, span {
-    color: #29332D;
+p, label {
+    color: #344B5E;
 }
 
-/* Header */
+/* ================= HEADER ================= */
+
 .app-header {
-    padding: 1.5rem 0 1.2rem 0;
-    border-bottom: 1px solid #DCE4DD;
-    margin-bottom: 1.8rem;
+    background-color: #FFFFFF;
+    padding: 2rem;
+    border: 1px solid #E0EAF1;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    border-top: 4px solid #238B91;
 }
 
 .app-label {
-    color: #3F7058;
+    color: #238B91;
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 1.5px;
     text-transform: uppercase;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.7rem;
+}
+
+.app-title {
+    color: #174A70;
+    font-size: 2rem;
+    font-weight: 750;
+    line-height: 1.3;
+    margin-bottom: 0.7rem;
 }
 
 .app-description {
-    color: #69756D;
-    font-size: 0.98rem;
-    line-height: 1.7;
-    max-width: 700px;
+    color: #64798A;
+    font-size: 0.97rem;
+    line-height: 1.8;
 }
 
-/* Section */
+/* ================= SECTION ================= */
+
 .section-heading {
-    font-size: 1.1rem;
-    font-weight: 650;
-    color: #244C3A;
-    padding-bottom: 0.6rem;
+    color: #174A70;
+    font-size: 1.12rem;
+    font-weight: 700;
+    padding-bottom: 0.7rem;
     margin-top: 1rem;
-    border-bottom: 1px solid #DCE4DD;
+    margin-bottom: 0.7rem;
+    border-bottom: 1px solid #DCE7EF;
 }
 
-/* Input */
+/* ================= INPUT ================= */
+
 div[data-baseweb="input"] > div,
 div[data-baseweb="select"] > div {
     background-color: #FFFFFF;
-    border: 1px solid #D5DED6;
+    border: 1px solid #D5E1EA;
     border-radius: 7px;
 }
 
 div[data-baseweb="input"] > div:focus-within,
 div[data-baseweb="select"] > div:focus-within {
-    border-color: #3F7058;
-    box-shadow: 0 0 0 1px #3F7058;
+    border-color: #238B91;
+    box-shadow: 0 0 0 1px #238B91;
 }
 
-/* Button */
+/* Input labels */
+.stNumberInput label,
+.stSelectbox label {
+    color: #344B5E !important;
+    font-weight: 550 !important;
+}
+
+/* ================= BUTTON ================= */
+
 .stFormSubmitButton button {
-    background-color: #244C3A !important;
+    background-color: #176B87 !important;
     color: #FFFFFF !important;
     border: none !important;
     border-radius: 7px !important;
     height: 3rem;
-    font-weight: 600;
+    font-weight: 650;
     transition: 0.2s ease;
 }
 
 .stFormSubmitButton button:hover {
-    background-color: #3F7058 !important;
-    border: none !important;
+    background-color: #238B91 !important;
+    color: #FFFFFF !important;
 }
 
-/* Result */
+/* ================= RESULT ================= */
+
 .result-container {
-    background-color: #EAF0EB;
-    border-left: 4px solid #3F7058;
-    padding: 1.3rem 1.5rem;
-    border-radius: 6px;
+    background-color: #E7F4F3;
+    border: 1px solid #C8E5E2;
+    border-left: 5px solid #238B91;
+    padding: 1.5rem;
+    border-radius: 9px;
     margin: 1rem 0;
 }
 
 .result-label {
-    color: #52685A;
-    font-size: 0.85rem;
-    font-weight: 600;
-    margin-bottom: 0.4rem;
+    color: #397B7D;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    margin-bottom: 0.5rem;
 }
 
 .result-value {
-    color: #244C3A;
-    font-size: 2.2rem;
+    color: #176B70;
+    font-size: 2.4rem;
     font-weight: 750;
+    line-height: 1.3;
 }
 
 .result-unit {
-    color: #52685A;
-    font-size: 0.95rem;
+    color: #397B7D;
+    font-size: 1rem;
+    font-weight: 500;
 }
 
-/* Sidebar */
+/* ================= SIDEBAR ================= */
+
 section[data-testid="stSidebar"] {
-    background-color: #EEF2ED;
-    border-right: 1px solid #DCE4DD;
+    background-color: #EAF2F7;
+    border-right: 1px solid #DCE7EF;
 }
 
 section[data-testid="stSidebar"] h1,
 section[data-testid="stSidebar"] h2,
 section[data-testid="stSidebar"] h3 {
-    color: #244C3A !important;
+    color: #174A70 !important;
 }
 
-/* Metric */
+/* ================= METRIC ================= */
+
 div[data-testid="stMetric"] {
     background-color: #FFFFFF;
-    border: 1px solid #DCE4DD;
-    padding: 0.9rem;
-    border-radius: 7px;
+    border: 1px solid #DCE7EF;
+    padding: 1rem;
+    border-radius: 8px;
 }
 
-/* Divider */
+div[data-testid="stMetricLabel"] {
+    color: #64798A !important;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #176B87 !important;
+}
+
+/* ================= EXPANDER ================= */
+
+div[data-testid="stExpander"] {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE7EF;
+    border-radius: 8px;
+}
+
+/* ================= DIVIDER ================= */
+
 hr {
-    border-color: #DCE4DD;
+    border-color: #DCE7EF;
 }
 
-/* Footer */
+/* ================= FOOTER ================= */
+
 .footer {
-    color: #89938C;
-    font-size: 0.78rem;
+    color: #8496A5;
+    font-size: 0.8rem;
     text-align: center;
     margin-top: 3rem;
-    padding-top: 1rem;
-    border-top: 1px solid #DCE4DD;
+    padding-top: 1.2rem;
+    border-top: 1px solid #DCE7EF;
 }
 
 </style>
@@ -201,15 +251,21 @@ def label(nama):
 st.markdown(f"""
 <div class="app-header">
     <div class="app-label">CARDIOVASCULAR ANALYSIS</div>
-    <h1>{meta["judul_aplikasi"]}</h1>
+
+    <div class="app-title">
+        {meta["judul_aplikasi"]}
+    </div>
+
     <div class="app-description">
-        Aplikasi ini digunakan untuk memperkirakan
-        <b>{meta["label_target"]}</b> berdasarkan data
-        karakteristik pengguna menggunakan model
+        Aplikasi prediksi <b>{meta["label_target"]}</b>
+        menggunakan model Machine Learning dengan metode
         Regresi Linear.
+
         <br><br>
-        Masukkan informasi sesuai kondisi Anda untuk
-        mendapatkan hasil estimasi dari model.
+
+        Silakan masukkan informasi sesuai kondisi Anda
+        untuk memperoleh hasil estimasi berdasarkan
+        model yang telah dilatih.
     </div>
 </div>
 """, unsafe_allow_html=True)
@@ -225,17 +281,18 @@ st.markdown(
 )
 
 st.caption(
-    "Lengkapi seluruh informasi berikut sesuai dengan kondisi Anda."
+    "Lengkapi informasi berikut untuk melakukan prediksi."
 )
 
 with st.form("formulir_prediksi"):
 
     masukan = {}
 
-    # Input numerik
+    # ---------------- NUMERIK ----------------
+
     if meta["kolom_numerik"]:
 
-        st.markdown("**Informasi numerik**")
+        st.markdown("**Informasi Numerik**")
 
         kolom = st.columns(2)
 
@@ -268,11 +325,12 @@ with st.form("formulir_prediksi"):
                         key=f"num_{nama}"
                     )
 
-    # Input kategorik
+    # ---------------- KATEGORIK ----------------
+
     if meta["kolom_kategorik"]:
 
         st.markdown("---")
-        st.markdown("**Informasi kategorik**")
+        st.markdown("**Informasi Kategorik**")
 
         kolom = st.columns(2)
 
@@ -319,34 +377,38 @@ if tombol:
         st.warning(
             f"Model menghasilkan nilai negatif "
             f"({hasil:,.2f} {meta['satuan_target']}). "
-            "Regresi Linear tidak memiliki batas bawah. "
-            "Kombinasi masukan tertentu dapat menghasilkan "
-            "nilai di luar rentang yang masuk akal."
+            "Regresi Linear tidak memiliki batas bawah, "
+            "sehingga kombinasi masukan tertentu dapat "
+            "menghasilkan nilai di luar rentang yang masuk akal. "
+            "Hasil ini perlu ditinjau lebih lanjut."
         )
 
     else:
 
         st.markdown(f"""
         <div class="result-container">
+
             <div class="result-label">
                 ESTIMASI {meta["label_target"].upper()}
             </div>
+
             <div class="result-value">
                 {hasil:,.2f}
                 <span class="result-unit">
                     {meta["satuan_target"]}
                 </span>
             </div>
+
         </div>
         """, unsafe_allow_html=True)
 
     st.caption(
-        f"MAE model pada data uji: ±{mae:,.2f} "
-        f"{meta['satuan_target']}. "
+        f"Rata-rata kesalahan model pada data uji adalah "
+        f"±{mae:,.2f} {meta['satuan_target']} (MAE). "
         "Hasil merupakan estimasi model, bukan kepastian."
     )
 
-    with st.expander("Lihat data masukan"):
+    with st.expander("Lihat data yang dikirim ke model"):
 
         st.dataframe(
             baris,
@@ -364,44 +426,50 @@ with st.sidebar:
     st.markdown("## Informasi Model")
 
     st.caption(
-        "Informasi performa model berdasarkan evaluasi data uji."
+        "Evaluasi performa model berdasarkan data pengujian."
     )
 
     st.divider()
 
     st.metric(
-        "R² Score",
-        f"{meta['metrik_uji']['r2']:.4f}"
+        label="R² Score",
+        value=f"{meta['metrik_uji']['r2']:.4f}"
     )
 
     st.metric(
-        "Mean Absolute Error",
-        f"{meta['metrik_uji']['mae']:,.2f}"
+        label="Mean Absolute Error (MAE)",
+        value=f"{meta['metrik_uji']['mae']:,.2f}"
     )
 
     st.metric(
-        "Root Mean Squared Error",
-        f"{meta['metrik_uji']['rmse']:,.2f}"
+        label="Root Mean Squared Error (RMSE)",
+        value=f"{meta['metrik_uji']['rmse']:,.2f}"
     )
 
     st.divider()
 
     st.markdown("**Detail Pelatihan**")
 
-    st.caption(f"Tanggal pelatihan: {meta['tanggal_latih']}")
+    st.caption(
+        f"Tanggal pelatihan: {meta['tanggal_latih']}"
+    )
 
-    st.caption(f"Library: scikit-learn {meta['versi_sklearn']}")
+    st.caption(
+        f"Library: scikit-learn {meta['versi_sklearn']}"
+    )
+
+    st.divider()
 
     st.markdown("**Sumber Dataset**")
 
     st.markdown(
-        f"[Lihat dataset di Kaggle]({meta['sumber_dataset']})"
+        f"[Lihat Dataset di Kaggle]({meta['sumber_dataset']})"
     )
 
     st.divider()
 
     st.caption(
-        "Model dikembangkan untuk keperluan "
+        "Aplikasi ini dikembangkan untuk keperluan "
         "pembelajaran dan penelitian."
     )
 
