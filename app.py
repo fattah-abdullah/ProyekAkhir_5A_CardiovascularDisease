@@ -24,7 +24,7 @@ st.set_page_config(
 st.markdown("""
 <style>
 
-/* General */
+/* GENERAL */
 .stApp {
     background-color: #F4F9FC;
     color: #263746;
@@ -36,7 +36,7 @@ st.markdown("""
     padding-bottom: 3rem;
 }
 
-/* Typography */
+/* TYPOGRAPHY */
 h1, h2, h3 {
     color: #205781 !important;
     font-weight: 650 !important;
@@ -46,7 +46,7 @@ p, label, span {
     color: #344B5E;
 }
 
-/* Header */
+/* HEADER */
 .app-header {
     padding: 1.5rem 0 1.2rem 0;
     border-bottom: 1px solid #DCEAF1;
@@ -69,7 +69,7 @@ p, label, span {
     max-width: 700px;
 }
 
-/* Section */
+/* SECTION */
 .section-heading {
     font-size: 1.1rem;
     font-weight: 650;
@@ -79,7 +79,7 @@ p, label, span {
     border-bottom: 1px solid #DCEAF1;
 }
 
-/* Input */
+/* INPUT */
 div[data-baseweb="input"] > div,
 div[data-baseweb="select"] > div {
     background-color: #FFFFFF;
@@ -93,48 +93,72 @@ div[data-baseweb="select"] > div:focus-within {
     box-shadow: 0 0 0 1px #159A9C;
 }
 
-/* ================= BUTTON ================= */
+/* BUTTON */
+div[data-testid="stFormSubmitButton"] {
+    width: 100%;
+}
 
-.stFormSubmitButton button,
-.stFormSubmitButton button p,
-div[data-testid="stFormSubmitButton"] button,
-div[data-testid="stFormSubmitButton"] button p {
+div[data-testid="stFormSubmitButton"] button {
+    width: 100%;
+    min-height: 3.2rem;
+    height: 3.2rem;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
     background-color: #159A9C !important;
     color: #FFFFFF !important;
+
     border: none !important;
     border-radius: 9px !important;
-    height: 3.2rem;
+
+    padding: 0.75rem 1.5rem !important;
+
     font-size: 1rem !important;
     font-weight: 650 !important;
-    letter-spacing: 0.2px;
-    transition: all 0.2s ease;
+
+    transition: background-color 0.2s ease;
 }
 
-/* Hover */
-.stFormSubmitButton button:hover,
-.stFormSubmitButton button:hover p,
-div[data-testid="stFormSubmitButton"] button:hover,
-div[data-testid="stFormSubmitButton"] button:hover p {
-    background-color: #117F83 !important;
+/* BUTTON TEXT */
+div[data-testid="stFormSubmitButton"] button p {
     color: #FFFFFF !important;
-    border: none !important;
+    font-size: 1rem !important;
+    font-weight: 650 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    line-height: 1.2 !important;
+    text-align: center !important;
 }
 
-/* Focus */
-.stFormSubmitButton button:focus,
+/* BUTTON INNER ELEMENTS */
+div[data-testid="stFormSubmitButton"] button * {
+    color: #FFFFFF !important;
+}
+
+/* BUTTON HOVER */
+div[data-testid="stFormSubmitButton"] button:hover {
+    background-color: #117F83 !important;
+    border: none !important;
+    color: #FFFFFF !important;
+}
+
+/* BUTTON FOCUS */
 div[data-testid="stFormSubmitButton"] button:focus {
     color: #FFFFFF !important;
     box-shadow: 0 0 0 3px #B8E4E2 !important;
 }
 
-/* Active */
-.stFormSubmitButton button:active,
-.stFormSubmitButton button:active p {
+/* BUTTON ACTIVE */
+div[data-testid="stFormSubmitButton"] button:active {
     background-color: #0D6D72 !important;
     color: #FFFFFF !important;
 }
 
-/* Result */
+/* RESULT */
 .result-container {
     background-color: #E5F5F2;
     border-left: 4px solid #159A9C;
@@ -161,7 +185,7 @@ div[data-testid="stFormSubmitButton"] button:focus {
     font-size: 0.95rem;
 }
 
-/* Sidebar */
+/* SIDEBAR */
 section[data-testid="stSidebar"] {
     background-color: #EAF3F8;
     border-right: 1px solid #DCEAF1;
@@ -173,7 +197,7 @@ section[data-testid="stSidebar"] h3 {
     color: #205781 !important;
 }
 
-/* Metric */
+/* METRIC */
 div[data-testid="stMetric"] {
     background-color: #FFFFFF;
     border: 1px solid #DCEAF1;
@@ -181,12 +205,12 @@ div[data-testid="stMetric"] {
     border-radius: 7px;
 }
 
-/* Divider */
+/* DIVIDER */
 hr {
     border-color: #DCEAF1;
 }
 
-/* Footer */
+/* FOOTER */
 .footer {
     color: #8499A8;
     font-size: 0.78rem;
@@ -259,7 +283,7 @@ with st.form("formulir_prediksi"):
 
     masukan = {}
 
-    # Input numerik
+    # INPUT NUMERIK
     if meta["kolom_numerik"]:
 
         st.markdown("**Informasi numerik**")
@@ -295,7 +319,7 @@ with st.form("formulir_prediksi"):
                         key=f"num_{nama}"
                     )
 
-    # Input kategorik
+    # INPUT KATEGORIK
     if meta["kolom_kategorik"]:
 
         st.markdown("---")
