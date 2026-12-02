@@ -3,6 +3,7 @@ import json
 import joblib
 import pandas as pd
 import streamlit as st
+import textwrap
 
 # ============================================================
 # KONFIGURASI APLIKASI
@@ -23,8 +24,7 @@ st.set_page_config(
 st.markdown("""
 <style>
 
-/* ================= GENERAL ================= */
-
+/* GENERAL */
 .stApp {
     background-color: #F4F8FB;
     color: #263746;
@@ -36,8 +36,7 @@ st.markdown("""
     padding-bottom: 3rem;
 }
 
-/* ================= TYPOGRAPHY ================= */
-
+/* TYPOGRAPHY */
 h1, h2, h3 {
     color: #174A70 !important;
     font-weight: 650 !important;
@@ -47,8 +46,7 @@ p, label {
     color: #344B5E;
 }
 
-/* ================= HEADER ================= */
-
+/* HEADER */
 .app-header {
     background-color: #FFFFFF;
     padding: 2rem;
@@ -81,8 +79,7 @@ p, label {
     line-height: 1.8;
 }
 
-/* ================= SECTION ================= */
-
+/* SECTION */
 .section-heading {
     color: #174A70;
     font-size: 1.12rem;
@@ -93,8 +90,7 @@ p, label {
     border-bottom: 1px solid #DCE7EF;
 }
 
-/* ================= INPUT ================= */
-
+/* INPUT */
 div[data-baseweb="input"] > div,
 div[data-baseweb="select"] > div {
     background-color: #FFFFFF;
@@ -108,15 +104,13 @@ div[data-baseweb="select"] > div:focus-within {
     box-shadow: 0 0 0 1px #238B91;
 }
 
-/* Input labels */
 .stNumberInput label,
 .stSelectbox label {
     color: #344B5E !important;
     font-weight: 550 !important;
 }
 
-/* ================= BUTTON ================= */
-
+/* BUTTON */
 .stFormSubmitButton button {
     background-color: #176B87 !important;
     color: #FFFFFF !important;
@@ -132,8 +126,7 @@ div[data-baseweb="select"] > div:focus-within {
     color: #FFFFFF !important;
 }
 
-/* ================= RESULT ================= */
-
+/* RESULT */
 .result-container {
     background-color: #E7F4F3;
     border: 1px solid #C8E5E2;
@@ -164,8 +157,7 @@ div[data-baseweb="select"] > div:focus-within {
     font-weight: 500;
 }
 
-/* ================= SIDEBAR ================= */
-
+/* SIDEBAR */
 section[data-testid="stSidebar"] {
     background-color: #EAF2F7;
     border-right: 1px solid #DCE7EF;
@@ -177,8 +169,7 @@ section[data-testid="stSidebar"] h3 {
     color: #174A70 !important;
 }
 
-/* ================= METRIC ================= */
-
+/* METRIC */
 div[data-testid="stMetric"] {
     background-color: #FFFFFF;
     border: 1px solid #DCE7EF;
@@ -194,22 +185,19 @@ div[data-testid="stMetricValue"] {
     color: #176B87 !important;
 }
 
-/* ================= EXPANDER ================= */
-
+/* EXPANDER */
 div[data-testid="stExpander"] {
     background-color: #FFFFFF;
     border: 1px solid #DCE7EF;
     border-radius: 8px;
 }
 
-/* ================= DIVIDER ================= */
-
+/* DIVIDER */
 hr {
     border-color: #DCE7EF;
 }
 
-/* ================= FOOTER ================= */
-
+/* FOOTER */
 .footer {
     color: #8496A5;
     font-size: 0.8rem;
@@ -248,9 +236,11 @@ def label(nama):
 # HEADER
 # ============================================================
 
-st.markdown(f"""
+header_html = f"""
 <div class="app-header">
-    <div class="app-label">CARDIOVASCULAR ANALYSIS</div>
+    <div class="app-label">
+        CARDIOVASCULAR ANALYSIS
+    </div>
 
     <div class="app-title">
         {meta["judul_aplikasi"]}
@@ -268,7 +258,12 @@ st.markdown(f"""
         model yang telah dilatih.
     </div>
 </div>
-""", unsafe_allow_html=True)
+"""
+
+st.markdown(
+    textwrap.dedent(header_html),
+    unsafe_allow_html=True
+)
 
 
 # ============================================================
@@ -385,9 +380,8 @@ if tombol:
 
     else:
 
-        st.markdown(f"""
+        result_html = f"""
         <div class="result-container">
-
             <div class="result-label">
                 ESTIMASI {meta["label_target"].upper()}
             </div>
@@ -398,9 +392,13 @@ if tombol:
                     {meta["satuan_target"]}
                 </span>
             </div>
-
         </div>
-        """, unsafe_allow_html=True)
+        """
+
+        st.markdown(
+            textwrap.dedent(result_html),
+            unsafe_allow_html=True
+        )
 
     st.caption(
         f"Rata-rata kesalahan model pada data uji adalah "
