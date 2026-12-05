@@ -1,0 +1,21 @@
+{
+  "varian": 1,
+  "nama": "Dasar",
+  "anggota": "(Salwa Ayudia Putri, 2488010042)",
+  "fitur_numerik": [
+    "ap_lo",
+    "height",
+    "weight",
+    "age"
+  ],
+  "fitur_kategorik": [],
+  "baris_latih": 55993,
+  "mae": 13.103633199360909,
+  "rmse": 25.12123477144695,
+  "r2": 0.05167534936659923,
+  "r2_latih": 0.0012057343473615978,
+  "cv_rata": 0.0012680445899512448,
+  "cv_simpangan": 0.0008380825650851372,
+  "sidik_jari_uji": "3e147073c4769645",
+  "catatan": "Seluruh fitur numerik apa adanya, imputasi median, tanpa penskalaan dan tanpa kolom kategorik."
+}
