@@ -11,7 +11,7 @@ Cardiovascular Disease
 Metode 1 - Regresi Linear (target: `ap_hi`)
 
 ### Tautan Aplikasi
-(Belum ada)
+(https://proyekakhir5acardiovasculardisease-vfxmzg95avrtosnffyisob.streamlit.app/)
 
 ### Cara Menjalankan Aplikasi
 (Belum ada)
