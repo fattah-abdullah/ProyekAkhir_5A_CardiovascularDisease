@@ -14,4 +14,4 @@ Metode 1 - Regresi Linear (target: `ap_hi`)
 (https://proyekakhir5acardiovasculardisease-vfxmzg95avrtosnffyisob.streamlit.app/)
 
 ### Cara Menjalankan Aplikasi
-(Belum ada)
+Buka URL tautan aplikasi di Browser anda
