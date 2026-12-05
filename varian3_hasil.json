@@ -1,0 +1,31 @@
+{
+  "varian": 3,
+  "nama": "Pemilihan Fitur",
+  "anggota": "(Abdullah Fattah, 2488010067)",
+  "fitur_numerik": [
+    "weight",
+    "age",
+    "ap_lo"
+  ],
+  "fitur_kategorik": [
+    "gender",
+    "cholesterol",
+    "gluc",
+    "smoke",
+    "alco",
+    "active"
+  ],
+  "baris_latih": 55993,
+  "mae": 12.865419837211231,
+  "rmse": 25.042997898184286,
+  "r2": 0.057573022978910204,
+  "r2_latih": 0.0015279374992518413,
+  "cv_rata": 0.0013888475946430613,
+  "cv_simpangan": 0.0008770065156703946,
+  "sidik_jari_uji": "3e147073c4769645",
+  "ambang_korelasi": 0.01,
+  "numerik_dibuang": [
+    "height"
+  ],
+  "catatan": "Fitur numerik disaring pada ambang korelasi 0.01, kolom kategorik ditambahkan lewat one-hot."
+}

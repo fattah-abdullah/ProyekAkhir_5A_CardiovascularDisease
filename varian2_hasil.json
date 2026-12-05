@@ -1,0 +1,23 @@
+{
+  "varian": 2,
+  "nama": "Perlakuan Data",
+  "anggota": "(Mifa Miftahul Falaah, 2488010072)",
+  "fitur_numerik": [
+    "ap_lo",
+    "height",
+    "weight",
+    "age"
+  ],
+  "fitur_kategorik": [],
+  "baris_latih": 50616,
+  "mae": 30.13358709472164,
+  "rmse": 242.06601244429652,
+  "r2": -87.05270607134233,
+  "r2_latih": 0.00409299230781901,
+  "cv_rata": 0.004271154146400957,
+  "cv_simpangan": 0.001165995425700701,
+  "sidik_jari_uji": "3e147073c4769645",
+  "baris_dibuang": 5377,
+  "persen_dibuang": 9.6,
+  "catatan": "Pencilan IQR dibuang dari data latih (5377 baris, 9.6%), lalu fitur numerik diskalakan."
+}
