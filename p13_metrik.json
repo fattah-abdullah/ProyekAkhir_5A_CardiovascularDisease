@@ -1,0 +1,114 @@
+{
+  "varian_terpilih": 3,
+  "nama_varian": "Pemilihan Fitur",
+  "anggota": "(Abdullah Fattah, 2488010067)",
+  "mae": 12.865419837211231,
+  "rmse": 25.042997898184286,
+  "r2": 0.057573022978910204,
+  "r2_garis_dasar": -0.0056140720428532465,
+  "sidik_jari_uji": "3e147073c4769645",
+  "penskalaan_mengubah_prediksi": false,
+  "perbandingan_varian": [
+    {
+      "varian": "Garis dasar (rata-rata)",
+      "MAE": 14.26900646570494,
+      "RMSE": 25.868910210003886,
+      "R2": -0.0056140720428532465
+    },
+    {
+      "varian": "Dasar",
+      "MAE": 13.103633199360909,
+      "RMSE": 25.12123477144695,
+      "R2": 0.05167534936659923
+    },
+    {
+      "varian": "Perlakuan Data",
+      "MAE": 30.13358709472164,
+      "RMSE": 242.06601244429652,
+      "R2": -87.05270607134233
+    },
+    {
+      "varian": "Pemilihan Fitur",
+      "MAE": 12.865419837211231,
+      "RMSE": 25.042997898184286,
+      "R2": 0.057573022978910204
+    }
+  ],
+  "rincian_varian": {
+    "1": {
+      "varian": 1,
+      "nama": "Dasar",
+      "anggota": "(Salwa Ayudia Putri, 2488010042)",
+      "fitur_numerik": [
+        "ap_lo",
+        "height",
+        "weight",
+        "age"
+      ],
+      "fitur_kategorik": [],
+      "baris_latih": 55993,
+      "mae": 13.103633199360909,
+      "rmse": 25.12123477144695,
+      "r2": 0.05167534936659923,
+      "r2_latih": 0.0012057343473615978,
+      "cv_rata": 0.0012680445899512448,
+      "cv_simpangan": 0.0008380825650851372,
+      "sidik_jari_uji": "3e147073c4769645",
+      "catatan": "Seluruh fitur numerik apa adanya, imputasi median, tanpa penskalaan dan tanpa kolom kategorik."
+    },
+    "2": {
+      "varian": 2,
+      "nama": "Perlakuan Data",
+      "anggota": "(Mifa Miftahul Falaah, 2488010072)",
+      "fitur_numerik": [
+        "ap_lo",
+        "height",
+        "weight",
+        "age"
+      ],
+      "fitur_kategorik": [],
+      "baris_latih": 50616,
+      "mae": 30.13358709472164,
+      "rmse": 242.06601244429652,
+      "r2": -87.05270607134233,
+      "r2_latih": 0.00409299230781901,
+      "cv_rata": 0.004271154146400957,
+      "cv_simpangan": 0.001165995425700701,
+      "sidik_jari_uji": "3e147073c4769645",
+      "baris_dibuang": 5377,
+      "persen_dibuang": 9.6,
+      "catatan": "Pencilan IQR dibuang dari data latih (5377 baris, 9.6%), lalu fitur numerik diskalakan."
+    },
+    "3": {
+      "varian": 3,
+      "nama": "Pemilihan Fitur",
+      "anggota": "(Abdullah Fattah, 2488010067)",
+      "fitur_numerik": [
+        "weight",
+        "age",
+        "ap_lo"
+      ],
+      "fitur_kategorik": [
+        "gender",
+        "cholesterol",
+        "gluc",
+        "smoke",
+        "alco",
+        "active"
+      ],
+      "baris_latih": 55993,
+      "mae": 12.865419837211231,
+      "rmse": 25.042997898184286,
+      "r2": 0.057573022978910204,
+      "r2_latih": 0.0015279374992518413,
+      "cv_rata": 0.0013888475946430613,
+      "cv_simpangan": 0.0008770065156703946,
+      "sidik_jari_uji": "3e147073c4769645",
+      "ambang_korelasi": 0.01,
+      "numerik_dibuang": [
+        "height"
+      ],
+      "catatan": "Fitur numerik disaring pada ambang korelasi 0.01, kolom kategorik ditambahkan lewat one-hot."
+    }
+  }
+}
